@@ -1,0 +1,18 @@
+crie o nome de 10 alunos aleatórios:
+Jungwon
+Evan
+Jay
+Jake
+Sunghoon
+Sunoo
+Ni-ki
+jin
+tae
+namjoom
+yoongi
+jimin
+jungkook
+jhope
+choi san
+
+
